@@ -1,0 +1,1 @@
+Unlike Codeforces, there is no API to get a list of contests. So, we have to access to a html page and parse it.
