@@ -1,0 +1,1 @@
+Unlike AtCoder, there is an official API to get a list of contest.
